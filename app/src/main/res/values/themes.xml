@@ -3,7 +3,7 @@
         <item name="colorPrimary">@color/purple_500</item>
         <item name="colorPrimaryVariant">@color/purple_700</item>
         <item name="colorSecondary">@color/teal_200</item>
-        <item name="colorBackground">@color/screen_background</item>
+        <item name="android:colorBackground">@color/screen_background</item>
         <item name="android:windowBackground">@color/screen_background</item>
         <item name="materialButtonStyle">@style/Widget.QrUtility.Button</item>
     </style>
