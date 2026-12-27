@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QR Utility</string>
+    <string name="action_generate">Generate QR Code</string>
+    <string name="action_generate_desc">Enter a website URL to create a QR code any smartphone camera can scan</string>
+    <string name="hint_url">https://example.com</string>
+    <string name="button_generate">Generate</string>
+    <string name="error_enter_url">Please enter a URL</string>
+    <string name="error_generate">Couldn't generate QR code</string>
+    <string name="tip">Tip: point your phone camera at the code to open the link</string>
+</resources>

@@ -1,0 +1,26 @@
+*.apk
+*.aab
+
+# Built application files
+*.apk
+*.aab
+*-debug.apk
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration file (sdk path, etc.)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.log
+.cxx/
+ExternalNativeBuild/
+
+# OS
+.DS_Store
+Thumbs.db
