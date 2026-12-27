@@ -19,7 +19,6 @@ jobs:
           distribution: temurin
           java-version: '17'
           cache: gradle
-        shell: bash
 
       - name: Set up Android SDK (command-line tools)
         run: |
@@ -29,28 +28,23 @@ jobs:
           mv $HOME/android-sdk/cmdline-tools/cmdline-tools $HOME/android-sdk/cmdline-tools/latest
           export ANDROID_HOME=$HOME/android-sdk
           echo "ANDROID_HOME=$ANDROID_HOME" >> $GITHUB_ENV
-        shell: bash
 
       - name: Install platform-tools, android-34, build-tools 34.0.0
         run: |
           yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --sdk_root=$ANDROID_HOME "platform-tools" "platforms;android-34" "build-tools;34.0.0"
-        shell: bash
 
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
-        shell: bash
 
       - name: Run lint
         run: ./gradlew lintDebug --no-daemon
         env:
           ANDROID_HOME: $HOME/android-sdk
-        shell: bash
 
       - name: Build debug APK
         run: ./gradlew assembleDebug --no-daemon
         env:
           ANDROID_HOME: $HOME/android-sdk
-        shell: bash
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
