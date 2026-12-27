@@ -30,13 +30,13 @@ android {
         targetCompatibility = JavaVersion.VERSION_1_8
     }
 
-    kotlin {
-        jvmTarget = "1.8"
-    }
-
     buildFeatures {
         viewBinding = true
     }
+}
+
+kotlin {
+    jvmTarget = "1.8"
 }
 
 dependencies {
